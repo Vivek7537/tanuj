@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Merge Studio",
+  "description": "An AI-powered tool to seamlessly merge multiple photos into a single, realistic, studio-quality group portrait. The tool extracts individuals, integrates them into a chosen background, and harmonizes lighting and color for a natural, camera-captured look.",
+  "requestFramePermissions": []
+}
